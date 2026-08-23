@@ -404,10 +404,10 @@ async def handle_callback(update: Update, context: ContextTypes.DEFAULT_TYPE):
                 "Chemistry": "BQACAgQAAxkBAAFSg8xqiv6CkuqcvKLI-WBQa0e3IPJMsgACxigaAm0QWFDzxFQq32A9DTOE",
                 "Physics": "YOUR_PHYSICS_FILE_ID_HERE",
                 "Biology": "YOUR_BIOLOGY_FILE_ID_HERE",
-                "Math": "YOUR_MATH_FILE_ID_HERE",
-                "English": "YOUR_ENGLISH_FILE_ID_HERE",
+                "Math": "BQACAgQAAxkBAAFShglqix0rsMQDMqkkES8Do9stpNnVXAACBSEAAr_QUFNGzWrSnajGuD0E",
+                "English": "BQACAgQAAxkBAAFShgdqix0rGW8bc5UF8jXImctDZzmgtwACAyEAAr_QUFOg0ltMFm9dgj0E",
                 "Civics": "YOUR_CIVICS_FILE_ID_HERE",
-                "SAT": "YOUR_SAT_FILE_ID_HERE"
+                "SAT": "BQACAgQAAxkBAAFShghqix0rKhjKYeiTh0cuEqhx6yDrDgACBCEAAr_QUFPHunURWlKqAT0E"
             }      
             # ፋይሉ ከተመዘገበ PDF ይልካል፡ ካልተመዘገበ በ AI generate ያደርጋል
             if subject in PDF_NOTES and not PDF_NOTES[subject].startswith("YOUR_"):
