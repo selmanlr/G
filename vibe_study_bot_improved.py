@@ -395,23 +395,43 @@ async def handle_callback(update: Update, context: ContextTypes.DEFAULT_TYPE):
             await query.message.reply_text(f"🎯 *Starting {subject} Quiz!*\n\nPreparing 10 questions...", parse_mode="Markdown")
             await send_question(update, context, int(chat_id))
 
-        elif data.startswith("notes_"):
+                elif data.startswith("notes_"):
             subject = data.split("_", 1)[1]
-            loading_msg = await query.message.reply_text(f"⏳ *Generating Summary Notes for {subject}...*")
             
-            prompt = f"Create a comprehensive 1-page Ethiopian Grade 12 UEE High-Yield Short Note for {subject}. Include main formulas, definitions, and laws."
-            ai_notes = ask_gemini_36_flash(prompt)
+            # 📁 የሁሉም ትምህርቶች PDF File IDs (አዲስ file_id ስታገኝ እዚህ ቦታ ላይ ቀይረው)
+            PDF_NOTES = {
+                "Chemistry": "BQACAgQAAxkBAAFSg8xqiv6CkuqcvKLI-WBQa0e3IPJMsgACxigaAm0QWFDzxFQq32A9DTOE",
+                "Physics": "YOUR_PHYSICS_FILE_ID_HERE",
+                "Biology": "YOUR_BIOLOGY_FILE_ID_HERE",
+                "Math": "YOUR_MATH_FILE_ID_HERE",
+                "English": "YOUR_ENGLISH_FILE_ID_HERE",
+                "Civics": "YOUR_CIVICS_FILE_ID_HERE",
+                "SAT": "YOUR_SAT_FILE_ID_HERE"
+            }
             
-            bio = BytesIO(ai_notes.encode('utf-8'))
-            bio.name = f"{subject}_Short_Notes_2026.txt"
-            
-            await context.bot.send_document(
-                chat_id=int(chat_id),
-                document=bio,
-                caption=f"📁 *{subject} Short Notes (2026 UEE Edition)*",
-                parse_mode="Markdown"
-            )
-            await loading_msg.delete()
+            # ፋይሉ ከተመዘገበ PDF ይልካል፡ ካልተመዘገበ በ AI generate ያደርጋል
+            if subject in PDF_NOTES and not PDF_NOTES[subject].startswith("YOUR_"):
+                await context.bot.send_document(
+                    chat_id=int(chat_id),
+                    document=PDF_NOTES[subject],
+                    caption=f"📚 *{subject} Short Notes (2026 UEE Edition PDF)*",
+                    parse_mode="Markdown"
+                )
+            else:
+                loading_msg = await query.message.reply_text(f"⏳ *Generating Summary Notes for {subject}...*")
+                prompt = f"Create a comprehensive 1-page Ethiopian Grade 12 UEE High-Yield Short Note for {subject}. Include main formulas, definitions, and laws."
+                ai_notes = ask_gemini_36_flash(prompt)
+                
+                bio = BytesIO(ai_notes.encode('utf-8'))
+                bio.name = f"{subject}_Short_Notes_2026.txt"
+                
+                await context.bot.send_document(
+                    chat_id=int(chat_id),
+                    document=bio,
+                    caption=f"📁 *{subject} Short Notes (2026 UEE Edition)*",
+                    parse_mode="Markdown"
+                )
+                await loading_msg.delete()
 
         elif data.startswith("ans_"):
             # Disable buttons after click
