@@ -34,7 +34,7 @@ logger = logging.getLogger(__name__)
 
 # 🔐 API Credentials
 BOT_TOKEN = "8852290846:AAFOAj3b0JtmxM3Y_-xZ7qJu3IPWC3lANpQ"
-GEMINI_API_KEY = "AQ.Ab8RN6JNRQ7K6kprfF0scJSDNB1rQpsD26Rwqo6-hflFEF1qPg"
+GEMINI_API_KEY = "AQ.Ab8RN6K71RDBR-DXyWnessio2mVjHykNff4MXunib-3MXbHy3A"
 
 # 👑 Admin Telegram Chat ID
 ADMIN_ID = 6252147135 
