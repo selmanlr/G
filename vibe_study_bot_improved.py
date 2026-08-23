@@ -379,6 +379,7 @@ async def handle_callback(update: Update, context: ContextTypes.DEFAULT_TYPE):
     try:
         if data.startswith("quiz_"):
             subject = data.split("_", 1)[1]
+            subject = data.split("_", 1)[1]
             questions = load_questions().get(subject, [])
             if not questions:
                 await query.message.reply_text(f"❌ No questions available for {subject} yet!", parse_mode="Markdown")
@@ -395,10 +396,10 @@ async def handle_callback(update: Update, context: ContextTypes.DEFAULT_TYPE):
             await query.message.reply_text(f"🎯 *Starting {subject} Quiz!*\n\nPreparing 10 questions...", parse_mode="Markdown")
             await send_question(update, context, int(chat_id))
 
-                elif data.startswith("notes_"):
+        elif data.startswith("notes_"):
             subject = data.split("_", 1)[1]
             
-            # 📁 የሁሉም ትምህርቶች PDF File IDs (አዲስ file_id ስታገኝ እዚህ ቦታ ላይ ቀይረው)
+            # 📁 የሁሉም ትምህርቶች PDF File IDs
             PDF_NOTES = {
                 "Chemistry": "BQACAgQAAxkBAAFSg8xqiv6CkuqcvKLI-WBQa0e3IPJMsgACxigaAm0QWFDzxFQq32A9DTOE",
                 "Physics": "YOUR_PHYSICS_FILE_ID_HERE",
@@ -407,8 +408,7 @@ async def handle_callback(update: Update, context: ContextTypes.DEFAULT_TYPE):
                 "English": "YOUR_ENGLISH_FILE_ID_HERE",
                 "Civics": "YOUR_CIVICS_FILE_ID_HERE",
                 "SAT": "YOUR_SAT_FILE_ID_HERE"
-            }
-            
+            }      
             # ፋይሉ ከተመዘገበ PDF ይልካል፡ ካልተመዘገበ በ AI generate ያደርጋል
             if subject in PDF_NOTES and not PDF_NOTES[subject].startswith("YOUR_"):
                 await context.bot.send_document(
