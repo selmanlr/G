@@ -1,0 +1,66 @@
+{
+  "Physics": [
+    {"q": "1. What is the SI unit of Force?", "options": {"A": "Joule", "B": "Newton", "C": "Watt", "D": "Pascal"}, "ans": "B", "exp": "The SI unit of Force is Newton (N). It is defined as the force needed to accelerate 1 kg of mass at 1 m/s²."},
+    {"q": "2. What is the acceleration due to gravity on Earth?", "options": {"A": "9.8 m/s²", "B": "8.9 m/s²", "C": "10.5 m/s²", "D": "12.0 m/s²"}, "ans": "A", "exp": "Standard gravity on Earth is 9.8 m/s² (approximately 10 m/s²). This value varies slightly with latitude and altitude."},
+    {"q": "3. Which law states F = ma?", "options": {"A": "Newton's 1st Law", "B": "Newton's 2nd Law", "C": "Newton's 3rd Law", "D": "Law of Gravitation"}, "ans": "B", "exp": "Newton's Second Law defines force as mass times acceleration (F = ma). This is the fundamental equation of dynamics."},
+    {"q": "4. Work done is zero when the angle between Force and Displacement is:", "options": {"A": "0°", "B": "45°", "C": "90°", "D": "180°"}, "ans": "C", "exp": "Work = F × d × cos(θ). When θ = 90°, cos(90°) = 0, so Work = 0. This occurs when force is perpendicular to displacement."},
+    {"q": "5. Kinetic energy depends on:", "options": {"A": "Mass and Velocity", "B": "Mass and Height", "C": "Force and Area", "D": "Power and Time"}, "ans": "A", "exp": "Kinetic energy KE = ½mv². It depends on mass and the square of velocity, not on height or other factors."},
+    {"q": "6. Power is defined as:", "options": {"A": "Work × Time", "B": "Work ÷ Time", "C": "Force ÷ Area", "D": "Mass × Acceleration"}, "ans": "B", "exp": "Power = Work ÷ Time. It measures the rate at which work is done. SI unit is Watts (W)."},
+    {"q": "7. Momentum is calculated as:", "options": {"A": "m × v", "B": "m ÷ v", "C": "F × t", "D": "m × a"}, "ans": "A", "exp": "Momentum p = m × v. It is a vector quantity representing the quantity of motion an object possesses."},
+    {"q": "8. Ohm's law formula is:", "options": {"A": "V = I ÷ R", "B": "V = I × R", "C": "R = V × I", "D": "I = V × R"}, "ans": "B", "exp": "Ohm's Law states V = I × R. Voltage equals current multiplied by resistance."},
+    {"q": "9. What type of lens converges light rays?", "options": {"A": "Concave", "B": "Convex", "C": "Flat", "D": "Diverging"}, "ans": "B", "exp": "Convex lenses converge parallel light rays to a focal point. They are thicker in the middle."},
+    {"q": "10. Frequency is measured in:", "options": {"A": "Meters", "B": "Seconds", "C": "Hertz", "D": "Joules"}, "ans": "C", "exp": "Frequency is measured in Hertz (Hz). 1 Hz = 1 cycle per second."}
+  ],
+  
+  "Chemistry": [
+    {"q": "1. What is the atomic number of Carbon?", "options": {"A": "4", "B": "6", "C": "8", "D": "12"}, "ans": "B", "exp": "Carbon has atomic number 6, meaning it has 6 protons in its nucleus. Its mass number is 12 for the most common isotope."},
+    {"q": "2. What is the primary product of photosynthesis?", "options": {"A": "Carbon Dioxide", "B": "Glucose", "C": "Nitrogen", "D": "Water"}, "ans": "B", "exp": "Glucose (C₆H₁₂O₆) is the primary product of photosynthesis. Plants use sunlight to convert CO₂ and H₂O into glucose."},
+    {"q": "3. What is pH of a neutral solution?", "options": {"A": "7", "B": "0", "C": "14", "D": "1"}, "ans": "A", "exp": "pH of neutral solution is 7. pH < 7 is acidic, pH > 7 is basic. pH scale ranges from 0-14."},
+    {"q": "4. Which gas is most abundant in the atmosphere?", "options": {"A": "Oxygen", "B": "Carbon Dioxide", "C": "Nitrogen", "D": "Hydrogen"}, "ans": "C", "exp": "Nitrogen (N₂) makes up about 78% of Earth's atmosphere. Oxygen is about 21%."},
+    {"q": "5. What is the formula for water?", "options": {"A": "H₂O", "B": "H₂O₂", "C": "HO", "D": "H₃O"}, "ans": "A", "exp": "Water's chemical formula is H₂O, consisting of 2 hydrogen atoms and 1 oxygen atom."},
+    {"q": "6. What are organic compounds primarily composed of?", "options": {"A": "Nitrogen and Oxygen", "B": "Carbon and Hydrogen", "C": "Sodium and Chlorine", "D": "Iron and Sulfur"}, "ans": "B", "exp": "Organic compounds are primarily composed of Carbon and Hydrogen. They form the basis of all living things."},
+    {"q": "7. Avogadro's Number is approximately:", "options": {"A": "6.02 × 10²²", "B": "6.02 × 10²³", "C": "6.02 × 10²⁴", "D": "6.02 × 10²¹"}, "ans": "B", "exp": "Avogadro's Number = 6.02 × 10²³ particles/mol. It is a fundamental constant in chemistry."},
+    {"q": "8. What is the oxidation state of Oxygen in most compounds?", "options": {"A": "+1", "B": "-1", "C": "-2", "D": "0"}, "ans": "C", "exp": "Oxygen has an oxidation state of -2 in most compounds (except in peroxides where it's -1, and O₂ where it's 0)."},
+    {"q": "9. Which bond type involves sharing of electrons?", "options": {"A": "Ionic Bond", "B": "Metallic Bond", "C": "Covalent Bond", "D": "Coordinate Bond"}, "ans": "C", "exp": "Covalent bonds involve sharing of electrons between atoms. Ionic bonds involve transfer of electrons."},
+    {"q": "10. What is the pH of lemon juice (approximately)?", "options": {"A": "2-3", "B": "4-5", "C": "6-7", "D": "8-9"}, "ans": "A", "exp": "Lemon juice has a pH of about 2-3 due to its citric acid content, making it highly acidic."}
+  ],
+  
+  "Biology": [
+    {"q": "1. What is the basic unit of life?", "options": {"A": "Atom", "B": "Molecule", "C": "Cell", "D": "Tissue"}, "ans": "C", "exp": "The cell is the basic unit of life. All living organisms are composed of one or more cells."},
+    {"q": "2. How many chromosomes do humans have?", "options": {"A": "23", "B": "46", "C": "92", "D": "48"}, "ans": "B", "exp": "Humans have 46 chromosomes (23 pairs). 22 pairs are autosomes and 1 pair are sex chromosomes."},
+    {"q": "3. Which organelle is responsible for producing energy in cells?", "options": {"A": "Nucleus", "B": "Mitochondria", "C": "Ribosome", "D": "Golgi Apparatus"}, "ans": "B", "exp": "Mitochondria are the powerhouses of the cell, producing ATP through cellular respiration."},
+    {"q": "4. What is the primary function of chloroplasts?", "options": {"A": "Protein synthesis", "B": "Photosynthesis", "C": "Energy storage", "D": "Waste removal"}, "ans": "B", "exp": "Chloroplasts perform photosynthesis, converting light energy into chemical energy (glucose) in plant cells."},
+    {"q": "5. What does DNA stand for?", "options": {"A": "Deoxyribonucleic Acid", "B": "Dynamic Nuclear Acid", "C": "Deoxyribose Nucleotide", "D": "Double Nucleic Arrangement"}, "ans": "A", "exp": "DNA stands for Deoxyribonucleic Acid. It carries genetic instructions for life in all living organisms."},
+    {"q": "6. What are the four bases in DNA?", "options": {"A": "A, U, G, C", "B": "A, T, G, C", "C": "A, T, U, C", "D": "T, U, G, C"}, "ans": "B", "exp": "The four DNA bases are Adenine (A), Thymine (T), Guanine (G), and Cytosine (C). Uracil (U) is found in RNA."},
+    {"q": "7. What is the process by which plants produce glucose?", "options": {"A": "Respiration", "B": "Fermentation", "C": "Photosynthesis", "D": "Transpiration"}, "ans": "C", "exp": "Photosynthesis is the process where plants use sunlight to produce glucose from CO₂ and water."},
+    {"q": "8. Which blood type is the universal donor?", "options": {"A": "AB+", "B": "A+", "C": "O-", "D": "B-"}, "ans": "C", "exp": "O- (Rh negative) blood type is the universal donor because it lacks A, B, and D antigens."},
+    {"q": "9. How many chambers does a human heart have?", "options": {"A": "2", "B": "3", "C": "4", "D": "5"}, "ans": "C", "exp": "The human heart has 4 chambers: 2 atria (upper) and 2 ventricles (lower)."},
+    {"q": "10. What is the process of cell division that produces gametes?", "options": {"A": "Mitosis", "B": "Meiosis", "C": "Binary Fission", "D": "Budding"}, "ans": "B", "exp": "Meiosis is the process of cell division that produces gametes (sex cells) with half the chromosome number."}
+  ],
+  
+  "Math": [
+    {"q": "1. What is the value of π (pi) approximately?", "options": {"A": "3.12", "B": "3.14", "C": "3.16", "D": "3.18"}, "ans": "B", "exp": "π ≈ 3.14159... It is the ratio of circumference to diameter of a circle."},
+    {"q": "2. What is the quadratic formula?", "options": {"A": "x = (-b ± √(b² - 4ac)) ÷ 2a", "B": "x = (-b ± √(b² + 4ac)) ÷ 2a", "C": "x = (b ± √(b² - 4ac)) ÷ 2a", "D": "x = (-b ± √(4ac - b²)) ÷ 2a"}, "ans": "A", "exp": "The quadratic formula is x = (-b ± √(b² - 4ac)) ÷ 2a, used to solve ax² + bx + c = 0."},
+    {"q": "3. What is 2³?", "options": {"A": "6", "B": "8", "C": "9", "D": "5"}, "ans": "B", "exp": "2³ = 2 × 2 × 2 = 8. Exponent indicates how many times to multiply the base."},
+    {"q": "4. What is the factorial of 5 (5!)?", "options": {"A": "25", "B": "100", "C": "120", "D": "130"}, "ans": "C", "exp": "5! = 5 × 4 × 3 × 2 × 1 = 120. Factorial multiplies all positive integers up to that number."},
+    {"q": "5. What is the sum of angles in a triangle?", "options": {"A": "90°", "B": "180°", "C": "270°", "D": "360°"}, "ans": "B", "exp": "The sum of all interior angles in any triangle is always 180°."},
+    {"q": "6. What is the Pythagorean theorem?", "options": {"A": "a + b = c", "B": "a² + b² = c²", "C": "a² - b² = c²", "D": "a × b = c²"}, "ans": "B", "exp": "The Pythagorean theorem states a² + b² = c², where c is the hypotenuse of a right triangle."},
+    {"q": "7. What is √16?", "options": {"A": "3", "B": "4", "C": "5", "D": "6"}, "ans": "B", "exp": "√16 = 4 because 4 × 4 = 16. Square root finds the number that multiplies by itself to give the original number."},
+    {"q": "8. What is the area formula for a rectangle?", "options": {"A": "Length + Width", "B": "2(Length + Width)", "C": "Length × Width", "D": "(Length × Width) ÷ 2"}, "ans": "C", "exp": "Area of rectangle = Length × Width. For a square with side a, area = a²."},
+    {"q": "9. What is 15% of 200?", "options": {"A": "20", "B": "25", "C": "30", "D": "35"}, "ans": "C", "exp": "15% of 200 = (15/100) × 200 = 0.15 × 200 = 30."},
+    {"q": "10. What is the derivative of x²?", "options": {"A": "2x", "B": "x", "C": "2", "D": "x³"}, "ans": "A", "exp": "The derivative of x² is 2x. In general, d/dx(xⁿ) = n·xⁿ⁻¹."}
+  ],
+  
+  "English": [
+    {"q": "1. What is the past tense of 'go'?", "options": {"A": "Goed", "B": "Goes", "C": "Went", "D": "Going"}, "ans": "C", "exp": "'Went' is the correct past tense of 'go'. It is an irregular verb in English."},
+    {"q": "2. Which sentence is grammatically correct?", "options": {"A": "She don't like apples", "B": "She doesn't like apples", "C": "She not like apples", "D": "She didn't likes apples"}, "ans": "B", "exp": "'She doesn't like apples' is correct. 'Doesn't' is the correct contraction for 'does not' with singular subjects."},
+    {"q": "3. What is a noun?", "options": {"A": "Action word", "B": "Describing word", "C": "Person, place, or thing", "D": "Connecting word"}, "ans": "C", "exp": "A noun is a word that represents a person, place, thing, or idea. Examples: cat, London, happiness."},
+    {"q": "4. What is the plural of 'child'?", "options": {"A": "Childs", "B": "Children", "C": "Childes", "D": "Childrens"}, "ans": "B", "exp": "'Children' is the correct irregular plural of 'child'. Other examples: man→men, woman→women, tooth→teeth."},
+    {"q": "5. What is a metaphor?", "options": {"A": "A comparison using 'like' or 'as'", "B": "A direct comparison without 'like' or 'as'", "C": "A type of poem", "D": "A series of words with the same sound"}, "ans": "B", "exp": "A metaphor is a direct comparison between two things without using 'like' or 'as'. Example: 'Life is a journey'."},
+    {"q": "6. What is the opposite of 'generous'?", "options": {"A": "Kind", "B": "Selfish", "C": "Friendly", "D": "Helpful"}, "ans": "B", "exp": "'Selfish' is the opposite of 'generous'. Generous means giving freely; selfish means thinking only of oneself."},
+    {"q": "7. What is a verb?", "options": {"A": "A word describing a noun", "B": "A word showing action or state", "C": "A word replacing a noun", "D": "A word connecting sentences"}, "ans": "B", "exp": "A verb is a word that expresses an action or state of being. Examples: run, eat, is, become."},
+    {"q": "8. Which word is spelled correctly?", "options": {"A": "Occassion", "B": "Occassyon", "C": "Occasion", "D": "Ocasion"}, "ans": "C", "exp": "'Occasion' is the correct spelling. A common misspelling is adding extra 'c's or 's's."},
+    {"q": "9. What is an adjective?", "options": {"A": "A word showing action", "B": "A word describing a noun", "C": "A word replacing a noun", "D": "A word joining clauses"}, "ans": "B", "exp": "An adjective is a word that describes or modifies a noun. Examples: beautiful, tall, blue, happy."},
+    {"q": "10. What does 'congruent' mean?", "options": {"A": "Different in shape and size", "B": "The same in shape and size", "C": "Smaller than", "D": "Larger than"}, "ans": "B", "exp": "'Congruent' means exactly matching in shape and size. In geometry, congruent figures are identical."}
+  ]
+}
